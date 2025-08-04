@@ -1,0 +1,1 @@
+Vercel-ready admin panel. Deploy using the `build` output directory setting.
